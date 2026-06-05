@@ -3,17 +3,20 @@ export default {
   theme: {
     extend: {
       colors: {
-        ink: '#152238',
-        sand: '#f6f1e7',
-        accent: '#d66a3d',
-        moss: '#6c7a4f'
+        ink: '#1A1110',
+        sand: '#2B1D1B',
+        accent: '#C47A5A',
+        moss: '#8F756B',
+        bone: '#F3E7DF',
+        ember: '#241715',
+        haze: '#C8B2A7'
       },
       fontFamily: {
-        display: ['Georgia', 'serif'],
-        body: ['"Trebuchet MS"', 'sans-serif']
+        display: ['"Segoe UI"', '"Trebuchet MS"', 'sans-serif'],
+        body: ['"Trebuchet MS"', '"Segoe UI"', 'sans-serif']
       },
       boxShadow: {
-        soft: '0 24px 60px rgba(21, 34, 56, 0.12)'
+        soft: '0 24px 60px rgba(8, 5, 5, 0.38)'
       }
     }
   },

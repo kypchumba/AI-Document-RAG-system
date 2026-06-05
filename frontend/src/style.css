@@ -3,16 +3,26 @@
 @tailwind utilities;
 
 :root {
-  color: #152238;
+  color: #f3e7df;
   background:
-    radial-gradient(circle at top left, rgba(214, 106, 61, 0.18), transparent 30%),
-    linear-gradient(180deg, #f8f3eb 0%, #f3ecdf 100%);
+    radial-gradient(circle at top left, rgba(196, 122, 90, 0.12), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(143, 117, 107, 0.08), transparent 24%),
+    linear-gradient(180deg, #140d0c 0%, #1a1110 48%, #120c0b 100%);
   font-family: "Trebuchet MS", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
 }
 
 body {
   margin: 0;
   min-height: 100vh;
+  color: #f3e7df;
+  background:
+    radial-gradient(circle at top left, rgba(196, 122, 90, 0.12), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(143, 117, 107, 0.08), transparent 24%),
+    linear-gradient(180deg, #140d0c 0%, #1a1110 48%, #120c0b 100%);
 }
 
 #app {
@@ -20,6 +30,6 @@ body {
 }
 
 .glass-panel {
-  background: rgba(255, 255, 255, 0.82);
+  background: rgba(43, 29, 27, 0.82);
   backdrop-filter: blur(18px);
 }

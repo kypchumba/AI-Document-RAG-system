@@ -34,26 +34,26 @@ async function submit() {
 </script>
 
 <template>
-  <section class="glass-panel rounded-[2rem] border border-white/70 p-6 shadow-soft">
+  <section class="glass-panel rounded-[2rem] border border-white/10 p-6 shadow-soft">
     <p class="text-sm uppercase tracking-[0.2em] text-accent">Ask</p>
     <h2 class="mt-2 font-display text-3xl">Query the indexed documents</h2>
 
-    <div class="mt-6 rounded-[1.5rem] bg-sand p-4">
+    <div class="mt-6 rounded-[1.5rem] bg-ink/55 p-4">
       <textarea
         v-model="question"
         rows="4"
-        class="w-full resize-none border-none bg-transparent text-base text-ink outline-none"
+        class="w-full resize-none border-none bg-transparent text-base text-bone outline-none placeholder:text-bone/35"
         placeholder="Ask a grounded question like: what are the key findings from the uploaded report?"
       />
 
       <div class="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <label class="flex items-center gap-3 text-sm text-ink/75">
+        <label class="flex items-center gap-3 text-sm text-bone/75">
           <input v-model="useLlm" type="checkbox" class="h-4 w-4 rounded border-ink/20 text-accent focus:ring-accent" />
           Generate a synthesized answer with Flan-T5
         </label>
 
         <button
-          class="rounded-full bg-ink px-5 py-3 text-sm font-semibold uppercase tracking-[0.15em] text-white transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50"
+          class="rounded-full bg-accent px-5 py-3 text-sm font-semibold uppercase tracking-[0.15em] text-ink transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50"
           :disabled="loading"
           @click="submit"
         >
@@ -69,14 +69,14 @@ async function submit() {
         <article
           v-for="item in history"
           :key="`${item.question}-${item.normalizedQuestion}`"
-          class="rounded-2xl border border-ink/10 bg-white p-4"
+          class="rounded-2xl border border-white/8 bg-ink/45 p-4"
         >
           <p class="font-semibold">{{ item.question }}</p>
-          <p class="mt-1 text-sm text-ink/60">Normalized: {{ item.normalizedQuestion }}</p>
-          <p v-if="item.answer" class="mt-3 text-sm text-ink/75">{{ item.answer }}</p>
+          <p class="mt-1 text-sm text-bone/60">Normalized: {{ item.normalizedQuestion }}</p>
+          <p v-if="item.answer" class="mt-3 text-sm text-bone/75">{{ item.answer }}</p>
         </article>
       </div>
-      <p v-else class="mt-3 text-sm text-ink/60">Your query history will appear here.</p>
+      <p v-else class="mt-3 text-sm text-bone/58">Your query history will appear here.</p>
     </div>
   </section>
 </template>
